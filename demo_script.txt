@@ -1,0 +1,21 @@
+# SecretEye Matrimonial Demo Script (45s)
+
+1. **Intro (0:00-0:10)**
+   - "Welcome to SecretEye, the first matrimonial app powered by family trust."
+   - Show Landing Page. Point out "Privacy First" and "Real Humans".
+
+2. **Explore & Profile (0:10-0:20)**
+   - Click "Explore Matches". Scroll through grid.
+   - Click on "Aarav Sharma". Show details.
+   - "You find a great profile, but is he real? Let's ask the family."
+
+3. **Verification (0:20-0:30)**
+   - Click "Verify with Family Network".
+   - (Transition to Dashboard) "Your family gets a private request."
+   - Show "Pending Verifications".
+
+4. **The Trust Chain (0:30-0:45)**
+   - Click "Try Demo Mode" to fast-forward.
+   - Show Match Result for "Ananya Gupta".
+   - **Crucial Moment**: Point to the Graph. "Look! Your Uncle Rajesh knows her family."
+   - Click "Export PDF". "Download the report and proceed with confidence."

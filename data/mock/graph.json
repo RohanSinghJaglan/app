@@ -1,0 +1,76 @@
+{
+    "nodes": [
+        {
+            "id": "me",
+            "label": "You",
+            "group": "me"
+        },
+        {
+            "id": "rel1",
+            "label": "Uncle Rajesh",
+            "group": "family"
+        },
+        {
+            "id": "rel2",
+            "label": "Aunt Meena",
+            "group": "family"
+        },
+        {
+            "id": "rel3",
+            "label": "Cousin Amit",
+            "group": "family"
+        },
+        {
+            "id": "target",
+            "label": "Aarav Sharma",
+            "group": "target"
+        },
+        {
+            "id": "target_dad",
+            "label": "Mr. Sharma",
+            "group": "target_family"
+        },
+        {
+            "id": "mutual",
+            "label": "Dr. Verma",
+            "group": "mutual"
+        }
+    ],
+    "edges": [
+        {
+            "from": "me",
+            "to": "rel1",
+            "label": "Uncle"
+        },
+        {
+            "from": "me",
+            "to": "rel2",
+            "label": "Aunt"
+        },
+        {
+            "from": "me",
+            "to": "rel3",
+            "label": "Cousin"
+        },
+        {
+            "from": "rel1",
+            "to": "mutual",
+            "label": "Colleague"
+        },
+        {
+            "from": "mutual",
+            "to": "target_dad",
+            "label": "Neighbor"
+        },
+        {
+            "from": "target_dad",
+            "to": "target",
+            "label": "Father"
+        },
+        {
+            "from": "rel2",
+            "to": "target",
+            "label": "Knows Family"
+        }
+    ]
+}

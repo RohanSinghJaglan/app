@@ -1,0 +1,114 @@
+[
+    {
+        "id": "v1",
+        "name": "Café Mocha Bliss",
+        "city": "Mumbai",
+        "area": "Bandra",
+        "type": "cafe",
+        "price_level": "₹₹",
+        "vibes": [
+            "romantic",
+            "casual"
+        ],
+        "rating": 4.5,
+        "tags": [
+            "coffee",
+            "quiet",
+            "books",
+            "cozy"
+        ]
+    },
+    {
+        "id": "v2",
+        "name": "SkyLine Rooftop",
+        "city": "Mumbai",
+        "area": "Worli",
+        "type": "rooftop",
+        "price_level": "₹₹₹",
+        "vibes": [
+            "scenic",
+            "romantic"
+        ],
+        "rating": 4.8,
+        "tags": [
+            "sunset",
+            "live music",
+            "cocktails",
+            "sea view"
+        ]
+    },
+    {
+        "id": "v3",
+        "name": "The Third Wave",
+        "city": "Bangalore",
+        "area": "Indiranagar",
+        "type": "cafe",
+        "price_level": "₹₹",
+        "vibes": [
+            "casual",
+            "work-friendly"
+        ],
+        "rating": 4.6,
+        "tags": [
+            "coffee",
+            "roastery",
+            "outdoor seating"
+        ]
+    },
+    {
+        "id": "v4",
+        "name": "Windmills Craftworks",
+        "city": "Bangalore",
+        "area": "Whitefield",
+        "type": "fine-dine",
+        "price_level": "₹₹₹₹",
+        "vibes": [
+            "classy",
+            "musical"
+        ],
+        "rating": 4.9,
+        "tags": [
+            "jazz",
+            "microbrewery",
+            "books",
+            "luxury"
+        ]
+    },
+    {
+        "id": "v5",
+        "name": "Lodhi Garden Picnic Spot",
+        "city": "Delhi",
+        "area": "Lodhi Road",
+        "type": "park",
+        "price_level": "Free",
+        "vibes": [
+            "nature",
+            "historic"
+        ],
+        "rating": 4.7,
+        "tags": [
+            "walk",
+            "picnic",
+            "monuments",
+            "winter sun"
+        ]
+    },
+    {
+        "id": "v6",
+        "name": "Diggin",
+        "city": "Delhi",
+        "area": "Chanakyapuri",
+        "type": "cafe",
+        "price_level": "₹₹",
+        "vibes": [
+            "romantic",
+            "instagrammable"
+        ],
+        "rating": 4.4,
+        "tags": [
+            "italian",
+            "fairy lights",
+            "outdoor"
+        ]
+    }
+]

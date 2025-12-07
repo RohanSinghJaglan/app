@@ -1,0 +1,93 @@
+[
+    {
+        "id": "u1",
+        "name": "Aarav Sharma",
+        "age": 29,
+        "location": "Mumbai, India",
+        "profession": "Senior Product Designer",
+        "company": "TechCorp",
+        "salary": "₹35L - ₹50L",
+        "education": "M.Des, NID Ahmedabad",
+        "height": "5'11\"",
+        "religion": "Hindu",
+        "caste": "Brahmin",
+        "bio": "Passionate about design and travel. Looking for a partner who values creativity and family traditions.",
+        "verified": true,
+        "trustScore": 92,
+        "badges": [
+            "ID Verified",
+            "Salary Verified",
+            "Family Vouched"
+        ],
+        "interests": [
+            "Photography",
+            "Hiking",
+            "Classical Music"
+        ],
+        "photos": [
+            "/mock/p1.jpg",
+            "/mock/p2.jpg"
+        ],
+        "mutualConnections": 3
+    },
+    {
+        "id": "u2",
+        "name": "Priya Patel",
+        "age": 27,
+        "location": "Bangalore, India",
+        "profession": "Dermatologist",
+        "company": "Apollo Hospitals",
+        "salary": "₹25L - ₹40L",
+        "education": "MBBS, MD, AIIMS",
+        "height": "5'6\"",
+        "religion": "Hindu",
+        "caste": "Patel",
+        "bio": "Doctor by profession, artist by heart. Love painting and weekend getaways.",
+        "verified": true,
+        "trustScore": 88,
+        "badges": [
+            "ID Verified",
+            "Education Verified"
+        ],
+        "interests": [
+            "Painting",
+            "Yoga",
+            "Reading"
+        ],
+        "photos": [
+            "/mock/p3.jpg",
+            "/mock/p4.jpg"
+        ],
+        "mutualConnections": 1
+    },
+    {
+        "id": "u3",
+        "name": "Rohan Mehta",
+        "age": 30,
+        "location": "Delhi, India",
+        "profession": "Entrepreneur",
+        "company": "FinTech Startup",
+        "salary": "₹50L+",
+        "education": "MBA, ISB Hyderabad",
+        "height": "6'0\"",
+        "religion": "Jain",
+        "caste": "Digambar",
+        "bio": "Building the future of finance. Coffee enthusiast and marathon runner.",
+        "verified": true,
+        "trustScore": 75,
+        "badges": [
+            "ID Verified",
+            "Startup Founder"
+        ],
+        "interests": [
+            "Running",
+            "Investing",
+            "Coffee"
+        ],
+        "photos": [
+            "/mock/p5.jpg",
+            "/mock/p6.jpg"
+        ],
+        "mutualConnections": 0
+    }
+]

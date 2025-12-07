@@ -1,0 +1,19 @@
+{
+    "status": "success",
+    "app_name": "SecretEye Premium",
+    "theme": "Midnight Dark",
+    "pages": [
+        "/onboarding",
+        "/dashboard",
+        "/explore",
+        "/profile/[id]",
+        "/chat",
+        "/premium"
+    ],
+    "artifacts": {
+        "readme": "README.md",
+        "investor_script": "docs/investor_script.md",
+        "architecture": "docs/architecture.md"
+    },
+    "demo_url": "http://localhost:3000/onboarding"
+}
